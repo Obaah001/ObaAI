@@ -1,0 +1,31 @@
+# obaAI Company Environment - Production Dependencies
+
+# Database & Storage
+asyncpg==0.29.0              # PostgreSQL async driver
+psycopg2-binary==2.9.9       # PostgreSQL sync driver (for migrations)
+redis==5.0.1                 # Redis client
+
+# Web Framework (for future API)
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Data Processing
+numpy==1.26.2
+pydantic==2.5.0
+
+# Utilities
+python-dotenv==1.0.0         # Environment variables
+PyYAML==6.0.1                # Configuration files
+
+# Monitoring & Logging
+structlog==23.2.0            # Structured logging
+
+# Security
+cryptography==41.0.7         # Encryption utilities
+python-jose[cryptography]==3.3.0  # JWT tokens
+
+# Development Tools (optional)
+pytest==7.4.3
+pytest-asyncio==0.21.1
+black==23.11.0               # Code formatter
+mypy==1.7.1                  # Type checker
